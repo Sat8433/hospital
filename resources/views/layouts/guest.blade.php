@@ -13,7 +13,8 @@
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
         <!-- Scripts -->
-        @vite(['resources/css/app.css', 'resources/js/app.js'])
+        <link rel="stylesheet" href="{{ asset('build/assets/app-Dem_dfcx.css') }}">
+        <script src="{{ asset('build/assets/app-BXDIKfr3.js') }}" defer></script>
         <style>
             body { font-family: 'Inter', sans-serif; }
         </style>
